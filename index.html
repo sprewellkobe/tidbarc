@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TiDB 多活架构深度解析</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+  <h1>TiDB 多活架构深度学习</h1>
+  <p>部署架构 · 高可用切换 · 分布式事务一致性</p>
+</div>
+<div class="tabs">
+  <button class="tab-btn active" onclick="switchTab(0)">📐 部署架构与数据流</button>
+  <button class="tab-btn" onclick="switchTab(1)">⚡ 高可用故障切换</button>
+  <button class="tab-btn" onclick="switchTab(2)">🔒 TSO 与分布式事务</button>
+</div>
+
+<!-- TAB 1 -->
+<div class="tab-content active" id="tab0"></div>
+<!-- TAB 2 -->
+<div class="tab-content" id="tab1"></div>
+<!-- TAB 3 -->
+<div class="tab-content" id="tab2"></div>
+
+<div class="svg-tooltip" id="tooltip"></div>
+<script src="tab1.js"></script>
+<script src="tab2.js"></script>
+<script src="tab3.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
